@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi, I'm Prashant Tomar  
 
-<!--
-**PrashantTomar7195/PrashantTomar7195** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Computer Science Student @ GLA University**  
+💻 Aspiring **Software Developer** | Learning **Java & DSA**  
+🌐 Passionate about **Web Development** & **Open Source**  
 
-Here are some ideas to get you started:
+----
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills & Tools
+- **Programming Languages**: Java, C basics  
+- **Core Subjects**: Data Structures & Algorithms (DSA), Computer Science Fundamentals  
+- **Web Development**: HTML, CSS, JavaScript  
+- **Tools & Platforms**: Git, GitHub, VS Code  
+- **Interests**: Web Development, Open Source Contributions
+
+----
+
+## 📫 Connect with me
+- [LinkedIn](www.linkedin.com/in/prashant-tomar-5832122a6)
+- [LeetCode](https://leetcode.com/u/Prashanttomar7195/)
+- 📧 Email: prashanttomar5749@gmail.com
+
