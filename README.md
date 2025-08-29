@@ -16,7 +16,7 @@
 ----
 
 ## 📫 Connect with me
-- [LinkedIn](www.linkedin.com/in/prashant-tomar-5832122a6)
+- [LinkedIn](https://www.linkedin.com/in/prashant-tomar-5832122a6/)
 - [LeetCode](https://leetcode.com/u/Prashanttomar7195/)
 - 📧 Email: prashanttomar5749@gmail.com
 
