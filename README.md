@@ -7,7 +7,7 @@
 ----
 
 ## 🔧 Skills & Tools
-- **Programming Languages**: Java, C basics  
+- **Programming Languages**: Java, SQL, C 
 - **Core Subjects**: Data Structures & Algorithms (DSA), Computer Science Fundamentals  
 - **Web Development**: HTML, CSS, JavaScript  
 - **Tools & Platforms**: Git, GitHub, VS Code  
