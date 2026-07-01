@@ -14,6 +14,13 @@
 - **Interests**: Web Development, Open Source Contributions
 
 ----
+## 🏆 Certifications
+
+- 🥇 **HackerRank SQL (Basic)**
+  - 📅 Issued: June 2026
+  - 🔗 [View Credential](https://www.hackerrank.com/certificates/ad3ba57a3421)
+
+----
 
 ## 📫 Connect with me
 - [LinkedIn](https://www.linkedin.com/in/prashant-tomar-5832122a6/)
